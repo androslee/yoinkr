@@ -102,7 +102,7 @@
     "@babel/parser": "8.0.4",
     "@jridgewell/trace-mapping": "0.3.31",
     "@modelcontextprotocol/server": "2.3.1",
-    "rea-agents": "6.7.0",
+    "rea-agents": "7.1.0",
     "zod": "4.6.6"
   },
   "devDependencies": {
