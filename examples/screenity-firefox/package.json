@@ -13,6 +13,6 @@
   "dependencies": {
     "esbuild": "0.25.12",
     "fabric": "7.4.0",
-    "web-ext": "10.8.0"
+    "web-ext": "10.10.0"
   }
 }
